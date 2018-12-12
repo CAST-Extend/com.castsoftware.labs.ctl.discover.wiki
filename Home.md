@@ -107,7 +107,8 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 # What results can you expect?
 
 Link between CTL file and program.
- 
+![CTL to Program](https://github.com/CAST-Extend/ControlParms/blob/master/CTLtoCobol.JPG)
+
 ## List of links between custom objects
 none
 
