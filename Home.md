@@ -1,4 +1,4 @@
-Welcome to the ControlParms wiki!
+Welcome to the Mainframe ControlParms wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -30,7 +30,7 @@ This is an extension for processing Mainframe Control Parms/Cards.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of Mainframe Cobol programs accessing DB2, use this extension to create link between control Parm and Cobol DB2 program.
+If your application consists of Mainframe Cobol programs accessing DB2, use this extension to create link between control Parm file and Cobol DB2 program.
 
 Use Cases of Extension:
 - 
@@ -89,7 +89,39 @@ Simply right click the "combined group" schema and then select Manage Extensions
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
-NA
+There are three processes in this extension.
+1. **Split_Mainframe_Punch_File.bat**
+Sometimes, Customer may deliver the Mainframe Control parm files into a punch file. In such cases, it is necessary to split the punch file into different individual files.
+Execute this batch file.
+Inputs are
+          a. directory where Punch file(with .txt extension) is present.
+          b. log file location
+          c. Python executable folder
+          d. app name
+          e. header format. executue VMEMBER/MEMBER etc.
+
+Output:
+          a. directory with individual control parameter files with '.ctl' extension is created.
+
+If customer has delivered Control Parameter folder instead of punch file, then skip this step and proceed to next step.
+But ensure all the files in the folder has '.ctl' extension.
+
+2. **Mainframe_CTL_Discoverer.bat**
+Control parameter files can be sqlscript/utilities etc. Some these files can be analysed via CAST AIP/UA exteension. But it is necessary to proper file extensions.
+This batch file helps to discover the language associated in the file.
+At present, three languages are identified.
+SQLscript
+CA-Easytrieve Language
+zOS Assembler
+
+Execute this batch file.
+Inputs are 
+          a. directory where Control files are present(with .ctl extension) is present.
+          b. log file location
+          c. Python executable folder
+          d. app name
+          e. header format. executue VMEMBER/MEMBER etc.
+
 
 <a name="analysis"></a>
 ## Analysis processing
