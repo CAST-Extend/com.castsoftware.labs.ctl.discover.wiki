@@ -112,7 +112,6 @@ This batch file helps to discover the language associated in the file.
 At present, three languages are identified.
 SQLscript
 CA-Easytrieve Language
-zOS Assembler
 
 Execute this batch file.
 Inputs are 
@@ -122,12 +121,22 @@ Inputs are
           d. app name
           e. header format. executue VMEMBER/MEMBER etc.
 
+Output is
+   - Folder with all the SQL files(Analyze with SQL Analyzer)
+   - folder with all .ESY file(Analyze with Easytrieve extension)
+
+3. **JCL_Procedure_Update.bat**
+In order to create links between Cobol DB2 program and the JCL step, it is necessary to resolve symbolic parameters in the JCL procedures. 
+This batch file resolves the symbolic parameter values used in SYSTSIN DD Card in JCL Procedure.
+Inputs are
+          a. directory where Control files are present(with .ctl extension) is present.
+          b. log file location
+          c. Python executable folder
 
 <a name="analysis"></a>
 ## Analysis processing
-
-Control files are expected to have .ctl extension.
-an file object will be created.
+After executing batch file in above step 2, Control parameters files are expected to have .ctl extension.
+an file object will be created for these files.
 if ctl file executes cobol db2 program, a link between program and CTL file will be created.
 
 ## Checks to be performed upon analysis
@@ -160,8 +169,7 @@ none
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
-
-- none
+JCL Overrides to JCL Procedure is not taken into account since its dynamic.
 
 <a name="rn"></a>
 # Release Notes
