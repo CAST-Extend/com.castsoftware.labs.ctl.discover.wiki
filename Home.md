@@ -1,4 +1,4 @@
-Welcome to the Mainframe ControlParms wiki!
+Welcome to the Mainframe com.castsoftware.labs.ctl.discover wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -30,11 +30,11 @@ This is an extension for processing Mainframe Control Parms/Cards.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of Mainframe Cobol programs accessing DB2, use this extension to create link between control Parm file and Cobol DB2 program.
+If your application consists of control parms, use this extension to identify the sql scripts and run DB2 control cards.
 
 Use Cases of Extension:
 - 
-Missing links between Cobol DB2 program and run parm
+Analyze Mainframe Control Parameter files.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -135,9 +135,8 @@ Inputs are
 
 <a name="analysis"></a>
 ## Analysis processing
-After executing batch file in above step 2, Control parameters files are expected to have .ctl extension.
-an file object will be created for these files.
-if ctl file executes cobol db2 program, a link between program and CTL file will be created.
+1. After executing batch file in above step 2, Control parameters files are expected to have .ctl extension.
+3. Symbolic overridden parameters in JCL Procedures in SYSTSIN card will be resolved.
 
 ## Checks to be performed upon analysis
 
@@ -147,8 +146,26 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
-Link between CTL file and program.
-![CTL to Program](https://github.com/CAST-Extend/ControlParms/blob/master/CTLtoCobol.JPG)
+1. Mainframe control parameter punch file will be split into multiple files.
+
+https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Mainframe_ctl_punch_file.png
+
+https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Split_Parm_File.png
+
+2. CTL type is discovered. Currently, SQL and Easytrieve languages are recognized. Files are renamed to .sql or .esy extension and moved to different folders in order to package it separately.
+
+Note: Only SQL DML is supported.
+
+3. Symbolic parameter in the JCL procedures is updated.
+
+Before running dynamic_to_static
+
+https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Before_Dynamic_to_Static.png
+
+After running dynamic_to_static
+
+https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/After_Dynamic_to_Static.png
+
 
 ## List of links between custom objects
 none
