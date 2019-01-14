@@ -90,7 +90,8 @@ Simply right click the "combined group" schema and then select Manage Extensions
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 Note:
-All the bat files described below are in binaries folder.
+1. All the bat files described below are in binaries folder.
+2. Before executing the batch files, update these with the location of python executable location, input folder location and the output folder location.
 
 There are three processes in this extension.
 1. **Split_Mainframe_Punch_File.bat**
