@@ -116,6 +116,7 @@ This batch file helps to discover the language associated in the file.
 At present, three languages are identified.
 SQLscript
 CA-Easytrieve Language
+C Language
 
 Execute this batch file.
 Inputs are 
@@ -156,7 +157,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 ![zOS_split_control_file](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Split_Parm_File.png)
 
-2. CTL type is discovered. Currently, SQL and Easytrieve languages are recognized. Files are renamed to .sql or .esy extension and moved to different folders in order to package it separately.
+2. CTL type is discovered. Currently, SQL/Easytrieve/C languages are recognized. Files are renamed to .sql/.esy/C extension and moved to different folders in order to package it separately.
 
 Note: Only SQL DML is supported.
 
