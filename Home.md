@@ -156,6 +156,8 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 Note: Only SQL DML is supported.
 
+![CTL Discoverer](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/CTL_Discoverer.png)
+
 3. Symbolic parameter in the JCL procedures is updated.
 
 Before running dynamic_to_static
