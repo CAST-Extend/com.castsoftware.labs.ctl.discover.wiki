@@ -90,7 +90,7 @@ Simply right click the "combined group" schema and then select Manage Extensions
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 Note:
-All the bat files described below is in binaries folder.
+All the bat files described below are in binaries folder.
 
 There are three processes in this extension.
 1. **Split_Mainframe_Punch_File.bat**
