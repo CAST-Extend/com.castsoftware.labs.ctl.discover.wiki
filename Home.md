@@ -148,9 +148,9 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 1. Mainframe control parameter punch file will be split into multiple files.
 
-https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Mainframe_ctl_punch_file.png
+![zOS_control_punch_file](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Mainframe_ctl_punch_file.png)
 
-https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Split_Parm_File.png
+![zOS_split_control_file](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Split_Parm_File.png)
 
 2. CTL type is discovered. Currently, SQL and Easytrieve languages are recognized. Files are renamed to .sql or .esy extension and moved to different folders in order to package it separately.
 
@@ -160,11 +160,11 @@ Note: Only SQL DML is supported.
 
 Before running dynamic_to_static
 
-https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Before_Dynamic_to_Static.png
+![Before_Dynamic_to_Static](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/Before_Dynamic_to_Static.png)
 
 After running dynamic_to_static
 
-https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/After_Dynamic_to_Static.png
+![After_Dynamic_to_Static](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.discover/blob/master/After_Dynamic_to_Static.png)
 
 
 ## List of links between custom objects
