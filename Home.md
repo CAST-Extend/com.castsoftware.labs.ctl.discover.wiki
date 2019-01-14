@@ -30,7 +30,7 @@ This is an extension for processing Mainframe Control Parms/Cards.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of control parms, use this extension to identify the sql scripts and run DB2 control cards.
+If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language.
 
 Use Cases of Extension:
 - 
