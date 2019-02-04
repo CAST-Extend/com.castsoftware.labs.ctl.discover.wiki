@@ -189,7 +189,7 @@ none
 <a name="knownIssues"></a>
 # Known issues
 
-- none
+1. Embedded SQL in a programming language is recognised but files will be .sql. so please check the content of file.
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
