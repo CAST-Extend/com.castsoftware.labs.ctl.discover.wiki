@@ -30,17 +30,16 @@ This is an extension for processing Mainframe Control Parms/Cards.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language.
+If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language. Note: Its more like Utility extension. It need not be installed on the triplet since it contains main() method.
 
 Use Cases of Extension:
 - 
-Analyze Mainframe Control Parameter files.
+Discover Mainframe Control Parameter files.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
-It relies on UA.  It also an application end extension.  
 Furthermore, it has been tested with:    
 - CAST AIP 8.3.6  
 
