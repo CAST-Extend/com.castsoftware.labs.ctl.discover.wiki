@@ -30,7 +30,7 @@ This is an extension for processing Mainframe Control Parms/Cards.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language. Note: Its more like Utility extension. It need not be installed on the triplet since it contains main() method.
+If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language. Note: Its a Utility extension. It need not be installed on the triplet since it contains main() method.
 
 Use Cases of Extension:
 - 
