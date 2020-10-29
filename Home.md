@@ -176,3 +176,6 @@ JCL Overrides to JCL Procedure is not taken into account since its dynamic.
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.
 
+## Version 1.0.1 Release Notes
+* Tool can now recognize Eagle88 code.
+
