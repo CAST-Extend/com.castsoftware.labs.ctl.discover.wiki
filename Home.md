@@ -182,3 +182,7 @@ JCL Overrides to JCL Procedure is not taken into account since its dynamic.
 ## Version 1.0.2 Release Notes
 * Tool can now recognize Eagle88 code.
 
+## Version 1.0.3 Release Notes
+* Mainframe_CTL_Discoverer.bat now supports splitting different file extensions into separate files. Config to be done in appconfig.xml.
+sourcefile -- provide the pds dump file extension(without dot)
+destfile -- provide the destination file extension(without dot)
