@@ -30,7 +30,7 @@ This is an extension for processing Mainframe Control Parms/Cards.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language. Note: Its a Utility extension. It need not be installed on the triplet since it contains main() method.
+If your application consists of control parameter files,use this extension of to discover if it contains sqlscript/easytrieve/C language/REXX/JCL. Note: Its a Utility extension. It need not be installed on the triplet since it contains main() method.
 
 Use Cases of Extension:
 - 
@@ -186,3 +186,6 @@ JCL Overrides to JCL Procedure is not taken into account since its dynamic.
 * Mainframe_CTL_Discoverer.bat now supports splitting different file extensions into separate files. Config to be done in appconfig.xml.
 sourcefile -- provide the pds dump file extension(without dot)
 destfile -- provide the destination file extension(without dot)
+
+## Version 1.0.4 Release Notes
+Discoverer batch script supports JCL, REXX.
