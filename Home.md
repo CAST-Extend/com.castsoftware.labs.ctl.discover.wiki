@@ -189,3 +189,6 @@ destfile -- provide the destination file extension(without dot)
 
 ## Version 1.0.4 Release Notes
 Discoverer batch script supports JCL, REXX.
+
+## Version 1.0.5 Release Notes
+Improvised discoverer script.
