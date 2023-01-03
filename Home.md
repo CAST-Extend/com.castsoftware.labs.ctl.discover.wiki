@@ -192,3 +192,6 @@ Discoverer batch script supports JCL, REXX.
 
 ## Version 1.0.5 Release Notes
 Improved discoverer script.
+
+## Version 1.0.7 Release Notes
+Specify the ctl file extension in appconfig.xml. Now you can directly provide the deploy path in Mainframe_CTL_Discoverer.bat. Tool will just rename the files to appropriate file extension. 
