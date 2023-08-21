@@ -94,6 +94,8 @@ CA-Easytrieve Language
 C Language
 
 Execute this batch file.
+Inputs are
+          a. directory where Control files are present(with .txt extension) is present.
 
 
 Output is
