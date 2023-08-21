@@ -94,12 +94,7 @@ CA-Easytrieve Language
 C Language
 
 Execute this batch file.
-Inputs are 
-          a. directory where Control files are present(with .ctl extension) is present.
-          b. log file location
-          c. Python executable folder
-          d. app name
-          e. header format. executue VMEMBER/MEMBER etc.
+
 
 Output is
    - Folder with all the SQL files(Analyze with SQL Analyzer)
@@ -196,6 +191,8 @@ Improved discoverer script.
 ## Version 1.0.7 Release Notes
 Specify the ctl file extension in appconfig.xml. Now you can directly provide the deploy path in Mainframe_CTL_Discoverer.bat. Tool will just rename the files to appropriate file extension. 
 
-
 ## Version 1.0.8 Release Notes
 zos Assembler files are detected.
+
+## Version 1.0.9 Release Notes
+Updated to make it compatible for CAST Highlight.
