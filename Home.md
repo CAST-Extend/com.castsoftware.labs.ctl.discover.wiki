@@ -198,3 +198,6 @@ zos Assembler files are detected.
 
 ## Version 1.0.9 Release Notes
 Updated to make it compatible for CAST Highlight.
+
+## Version 1.0.10 Release Notes
+fixed bug in splitmfPunchfile.py
